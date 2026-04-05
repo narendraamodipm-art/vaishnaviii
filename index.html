@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Vaishnavi ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ff8fb1, #ffc3a0, #f9d1ff);
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Background glow circles */
+        .bg-blur {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(100px);
+            opacity: 0.35;
+            z-index: 0;
+            animation: floatBlob 10s ease-in-out infinite alternate;
+        }
+
+        .blur1 {
+            width: 250px;
+            height: 250px;
+            background: #ff4f87;
+            top: 10%;
+            left: 5%;
+        }
+
+        .blur2 {
+            width: 300px;
+            height: 300px;
+            background: #ffd166;
+            bottom: 10%;
+            right: 5%;
+            animation-delay: 2s;
+        }
+
+        .blur3 {
+            width: 220px;
+            height: 220px;
+            background: #c77dff;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-delay: 4s;
+        }
+
+        @keyframes floatBlob {
+            from {
+                transform: translateY(0px) scale(1);
+            }
+            to {
+                transform: translateY(-25px) scale(1.08);
+            }
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+        }
+
+        .section {
+            padding: 70px 20px;
+            max-width: 1100px;
+            margin: auto;
+            animation: fadeUp 1s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 28px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+            padding: 35px;
+        }
+
+        h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 18px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            font-size: 34px;
+            margin-bottom: 25px;
+            text-shadow: 0 4px 18px rgba(0,0,0,0.12);
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .hero-sub {
+            margin-top: 10px;
+            font-size: 21px;
+            opacity: 0.95;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.22);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.18);
+            color: white;
+            padding: 28px 20px;
+            border-radius: 24px;
+            font-size: 19px;
+            font-weight: 600;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            transition: all 0.35s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 18px 35px rgba(0,0,0,0.18);
+        }
+
+        /* Premium animated button */
+        .btn {
+            position: relative;
+            display: inline-block;
+            margin-top: 28px;
+            padding: 16px 34px;
+            font-size: 18px;
+            font-weight: 700;
+            border: none;
+            border-radius: 999px;
+            cursor: pointer;
+            color: white;
+            background: linear-gradient(135deg, #ff4f87, #ff7eb3);
+            box-shadow: 0 10px 28px rgba(255, 79, 135, 0.35);
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 120%;
+            height: 100%;
+            background: linear-gradient(
+                120deg,
+                transparent,
+                rgba(255,255,255,0.45),
+                transparent
+            );
+            transform: skewX(-25deg);
+            transition: 0.7s;
+        }
+
+        .btn:hover::before {
+            left: 120%;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px) scale(1.04);
+            box-shadow: 0 16px 35px rgba(255, 79, 135, 0.45);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .message-box {
+            display: none;
+            margin-top: 28px;
+            font-size: 22px;
+            line-height: 1.8;
+            padding: 28px;
+            border-radius: 24px;
+            background: rgba(255,255,255,0.16);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.18);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            animation: fadeUp 0.6s ease;
+        }
+
+        .shayari {
+            font-size: 24px;
+            line-height: 1.9;
+        }
+
+        .mini-text {
+            margin-top: 16px;
+            font-size: 17px;
+            opacity: 0.9;
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            font-size: 20px;
+            animation: floatUp 6s linear forwards;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-110vh) scale(1.4);
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 38px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            p {
+                font-size: 18px;
+            }
+
+            .shayari {
+                font-size: 20px;
+            }
+
+            .glass {
+                padding: 25px;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background blobs -->
+    <div class="bg-blur blur1"></div>
+    <div class="bg-blur blur2"></div>
+    <div class="bg-blur blur3"></div>
+
+    <div class="container">
+
+        <!-- Welcome -->
+        <div class="section">
+            <div class="glass">
+                <h1>Hi Vaishnavi ❤️</h1>
+                <p class="hero-sub">
+                    This little webpage is just a small effort to bring a smile to your day ✨
+                </p>
+            </div>
+        </div>
+
+        <!-- Personal Message -->
+        <div class="section">
+            <div class="glass">
+                <h2>A Little Note For You</h2>
+                <p>
+                    Hi Vaishnavi,<br><br>
+                    You might not know this, but seeing you at the office adds a little extra positivity to my day.<br><br>
+                    Your presence brings a calm and pleasant energy, and somehow the day feels a little better whenever you're around.<br><br>
+                    I just wanted to say this in a small, cute way 💖
+                </p>
+            </div>
+        </div>
+
+        <!-- Things I Like -->
+        <div class="section">
+            <div class="glass">
+                <h2>Things I Like About You</h2>
+                <div class="card-container">
+                    <div class="card">✨ Your Positive Energy</div>
+                    <div class="card">😊 Your Warm Smile</div>
+                    <div class="card">😊 Your cute  face</div>
+                    <div class="card">💫 Beauty + Intelligence</div>
+                    <div class="card">🌸 Your Calm Presence</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Crush Section -->
+        <div class="section">
+            <div class="glass">
+                <h2>One Honest Thing ❤️</h2>
+                <p>
+                    I’ve had a little crush on you for a while ❤️<br>
+                    And every time I see you, you somehow make my day a little better ✨
+                </p>
+
+                <button class="btn" onclick="showCrushMessage()">Tap Here 💌</button>
+
+                <div id="crushMessage" class="message-box">
+                    Just wanted to finally say it in a sweet little way 🥹💖
+                </div>
+            </div>
+        </div>
+
+        <!-- Coffee Invite -->
+        <div class="section">
+            <div class="glass">
+                <h2>A Small Question ☕</h2>
+                <p>
+                    Can I take you for coffee sometime?<br>
+                    <span class="mini-text">No pressure at all — just a nice little break and good conversation 🌷</span>
+                </p>
+
+                <button class="btn" onclick="showCoffeeDate()">Yes, that sounds nice ☕</button>
+
+                <div id="coffeeDateMessage" class="message-box">
+                    That genuinely means a lot to me, Vaishnavi 🥹❤️<br><br>
+                    Looking forward to spending some nice time with you ☕✨
+                </div>
+            </div>
+        </div>
+
+        <!-- Surprise -->
+        <div class="section">
+            <div class="glass">
+                <h2>A Small Surprise 🎁</h2>
+                <button class="btn" onclick="showSecret()">Click for a Cute Surprise ✨</button>
+
+                <div id="secret" class="message-box">
+                    <div class="shayari">
+                        Knock knock!<br>
+                        Who’s there?<br>
+                        Someone.<br>
+                        Someone who?<br><br>
+                        Someone who may have a tiny crush on you and finally found a cute way to say it 🙂💖
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function showSecret() {
+            document.getElementById("secret").style.display = "block";
+        }
+
+        function showCoffeeDate() {
+            document.getElementById("coffeeDateMessage").style.display = "block";
+        }
+
+        function showCrushMessage() {
+            document.getElementById("crushMessage").style.display = "block";
+        }
+
+        // Floating hearts
+        setInterval(() => {
+            let heart = document.createElement("div");
+            heart.className = "heart";
+            heart.innerHTML = ["❤️","💖","💕","💗","✨"][Math.floor(Math.random() * 5)];
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.fontSize = (16 + Math.random() * 22) + "px";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }, 450);
+    </script>
+
+</body>
+</html>
